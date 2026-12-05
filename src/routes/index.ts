@@ -64,6 +64,13 @@ export interface RouteRequestPopulated {
 
 export interface Estimate extends Omit<Route, "actions"> {
   actions: RouteActionResponse[];
+  /**
+   * The lowest explicit slippage, in percent, this route accepts: the sum over its swaps and
+   * Coral V2 fills that run after a wait (bridge or deposit) of a floor plus a term growing with
+   * the predicted wait, by token class. A request below it gets a 400 naming it. Absent from
+   * routes quoted before squid-api served it.
+   */
+  minimumSlippage?: number;
 }
 
 export interface Route {
