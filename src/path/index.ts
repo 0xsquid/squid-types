@@ -109,6 +109,8 @@ export enum PathFeature {
   // CoralV2 Stellar native-DEX hooks (ISS-2472): gated per chain type like the Solana / XRPL ones
   includeCoralV2StellarPreHooks = "15",
   includeCoralV2StellarPostHooks = "16",
+  // External DEX aggregator legs, provider-neutral
+  includeDexAggregators = "17",
   // Add more features as needed
 }
 
