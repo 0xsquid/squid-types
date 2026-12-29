@@ -157,6 +157,7 @@ export enum DexType {
   UNISWAP_V4 = "uniswap-v4",
   MENTO_V2 = "mento-v2",
   MENTO_V3 = "mento-v3",
+  DEX_AGGREGATOR = "dex-aggregator",
   // COSMOS
   OSMOSIS = "osmosis",
   ASTROPORT = "astroport",
